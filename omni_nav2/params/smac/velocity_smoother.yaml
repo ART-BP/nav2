@@ -5,7 +5,7 @@ velocity_smoother:
     scale_velocities: false
     feedback: OPEN_LOOP
     max_velocity:
-    - 0.5
+    - 1.0
     - 0.35
     - 1.0
     min_velocity:
